@@ -1,10 +1,10 @@
 # FOG Deployment Server — IT Portfolio Project
 
 **Author:** Ahmad Faizi
-**Program:** PC-Technicus, CVO Encora (2025–2026)
+**Program:** Computeroperator, CVO Encora (2025–2026)
 **Supervisor:** Paul Vanwelden
 
-A complete, self-built imaging and deployment infrastructure for managing Windows and Linux endpoints at scale, built from bare metal up as a formal portfolio deliverable for the PC-Technicus program.
+A complete, self-built imaging and deployment infrastructure for managing Windows and Linux endpoints at scale, built from bare metal up as a formal portfolio deliverable for the Computeroperator program.
 
 This project documents the full build of a **FOG Project** deployment server running on **Proxmox VE**, including network setup, server hardening, golden image creation for Windows 11 and Ubuntu 24.04, and automated software deployment via custom snap-ins.
 
